@@ -35,7 +35,6 @@ export default function Boglanish() {
         <section className="w-full py-20 bg-white">
             <div className="max-w-7xl mx-auto px-6 flex flex-col min-[900px]:flex-row gap-16">
                 
-                {/* Chap taraf - Form */}
                 <div className="w-full min-[900px]:w-1/2">
                     <h2 className="text-4xl md:text-5xl font-bold text-[#232536] mb-4">
                         {t('contact-title')}
@@ -81,7 +80,7 @@ export default function Boglanish() {
                         />
                         <button
                             type="submit"
-                            className="bg-[#F58A07] text-white font-bold px-12 py-4 rounded-full w-60"
+                            className="bg-[#F58A07] cursor-pointer text-white font-bold px-12 py-4 rounded-full w-60"
                         >
                             {t('submit-btn')}
                         </button>
@@ -89,16 +88,16 @@ export default function Boglanish() {
                 </div>
 
                 <div className="w-full min-[900px]:w-1/2">
-                    <div className="flex flex-col md:flex-row gap-12 mb-12">
+                    <div className="flex flex-col md:flex-row gap-12 mb-30">
                         <div>
-                            <h4 className="text-[#232536] font-bold text-lg mb-4 opacity-50">{t('location')}</h4>
-                            <p className="text-[#232536] text-xl font-medium">
+                            <h4 className="text-[#0D1317] font-medium text-2xl mb-4">{t('location')}</h4>
+                            <p className="text-[#5B5B5B] text-[18px] font-medium">
                                 DLF Cybercity, Bhubaneswar, India
                             </p>
                         </div>
                         <div>
-                            <h4 className="text-[#232536] font-bold text-lg mb-4 opacity-50">{t('contact-us')}</h4>
-                            <p className="text-[#232536] text-xl font-medium">020 7993 2905</p>
+                            <h4 className="text-[#0D1317] font-medium text-2xl mb-4">{t('contact')}</h4>
+                            <p className="text-[#5B5B5B] text-[18px] font-medium">020 7993 2905</p>
                         </div>
                     </div>
                     
